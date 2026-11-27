@@ -1,0 +1,1 @@
+- Mock Bunker creation channels , create bullshit bunkers in a fun and sarcastic way
