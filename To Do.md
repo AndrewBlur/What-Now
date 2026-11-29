@@ -44,3 +44,15 @@
 	- [ ] November
 		- [ ] Websockets
 		- [ ] AI Engineering Book
+		- [x] wasted this month
+	- [ ] December
+		- [ ] Utubber
+			- [ ] three shorts per day
+			- [ ] one long video per week in drew's footage
+		- [ ] Study Goals
+			- [ ] Websockets
+			- [ ] AI Engineering book
+			- [ ] Company Goals
+				- [ ] Study about anomaly detection
+				- [ ] harness engineering
+				- [ ] sam3

@@ -527,3 +527,12 @@ Nothing
 #07/09/2026
 - [x] Chapter 8
 - [ ] 
+
+#29/11/2026
+- Shorts 
+	- [x] 2 Caveman
+	- [x] 2 Drew's 
+- Studying
+	- [ ] SAM 1, 2 ,3
+	- [ ] Websockets
+	- [ ] AI Engineering Book Chapter 1
