@@ -1,6 +1,4 @@
 
-Here is the complete **zero-voiceover, multi-angle CCTV screenplay** (`~47 seconds`, seamless loop) built for **real Blender 3D + Optical Halation + `ntsc-rs` magnetic VHS physics** — zero Node.js overlays, zero spoken narration, 100% visual & sonic cinema.
-
 
 ```ps
 powershell -ExecutionPolicy Bypass -File D:\Youtube\cleanup.ps1
@@ -8,3 +6,12 @@ powershell -ExecutionPolicy Bypass -File D:\Youtube\cleanup.ps1
 
 --RawFrames
 
+**To stop it:**
+
+Stop-Process -Name blender
+
+**To continue later:**
+
+powershell -ExecutionPolicy Bypass -File D:\Youtube\channels\drews_footage\series\moms_ipad\run_part.ps1 -Part 02 -Step render
+
+Then run the same command with `-Step post`.
